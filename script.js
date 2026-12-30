@@ -722,7 +722,7 @@ function renderChapterVideo(num) {
     host.innerHTML = `
         <div class="chapter-audio chapter-video" id="chapter-video-wrap" style="display:none;">
             <div class="audio-head">
-                <span>🎬 شرح الفصل ${num} بالفيديو</span>
+                <span>🎬 شرح القسم ${num} بالفيديو</span>
                 <span class="audio-badge">شاهدي واقرأي</span>
             </div>
             <div class="video-box" id="video-box">
